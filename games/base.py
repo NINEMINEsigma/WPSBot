@@ -74,7 +74,8 @@ def get_help_message() -> str:
 - `.idiom blacklist` - 查看黑名单
 
 ### ⚫ 五子棋
-- `.gomoku @对手` - 发起对战
+- `.gomoku challenge` - 发起挑战
+- `.gomoku accept` - 接受挑战
 - `.gomoku A1` - 落子
 - `.gomoku show` - 显示棋盘
 - `.gomoku resign` - 认输
