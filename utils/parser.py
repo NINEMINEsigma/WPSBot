@@ -35,6 +35,11 @@ class CommandParser:
         '.成语接龙': 'idiom',
         '.成语': 'idiom',
         
+        # 五子棋
+        '.gomoku': 'gomoku',
+        '.五子棋': 'gomoku',
+        '.gobang': 'gomoku',
+        
         # 帮助
         '.help': 'help',
         '.帮助': 'help',
