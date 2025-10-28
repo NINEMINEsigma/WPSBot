@@ -30,6 +30,11 @@ class CommandParser:
         '.quiz': 'quiz',
         '.问答': 'quiz',
         
+        # 成语接龙
+        '.idiom': 'idiom',
+        '.成语接龙': 'idiom',
+        '.成语': 'idiom',
+        
         # 帮助
         '.help': 'help',
         '.帮助': 'help',

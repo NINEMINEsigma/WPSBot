@@ -64,6 +64,15 @@ def get_help_message() -> str:
 - `.quiz` - 随机问题
 - `.quiz 答案` - 回答问题
 
+### 🀄 成语接龙
+- `.idiom start [成语]` - 开始游戏
+- `.idiom [成语]` - 接龙
+- `.idiom [成语] @某人` - 接龙并指定下一位
+- `.idiom stop` - 结束游戏
+- `.idiom status` - 查看状态
+- `.idiom reject [词语]` - 拒绝词语加入黑名单（仅发起人）
+- `.idiom blacklist` - 查看黑名单
+
 ### 其他
 - `.help` - 显示帮助
 - `.stats` - 查看个人统计
@@ -95,7 +104,8 @@ def get_stats_message(user_id: int) -> str:
     game_names = {
         'rps': '✊ 石头剪刀布',
         'guess': '🔢 猜数字',
-        'quiz': '📝 问答游戏'
+        'quiz': '📝 问答游戏',
+        'idiom': '🀄 成语接龙'
     }
     
     for row in stats:
