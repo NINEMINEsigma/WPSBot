@@ -15,5 +15,8 @@ pydantic-settings==2.1.0
 # 系统监控
 psutil==7.1.2
 
+# 拼音处理
+pypinyin==0.51.0
+
 # 注意：使用Python标准库sqlite3，不引入SQLAlchemy
 
