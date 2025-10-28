@@ -70,6 +70,8 @@ def get_help_message() -> str:
 - `.idiom [成语] @某人` - 接龙并指定下一位
 - `.idiom stop` - 结束游戏
 - `.idiom status` - 查看状态
+- `.idiom reject [词语]` - 拒绝词语加入黑名单（仅发起人）
+- `.idiom blacklist` - 查看黑名单
 
 ### 其他
 - `.help` - 显示帮助
