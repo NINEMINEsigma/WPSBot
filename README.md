@@ -261,7 +261,6 @@ GOMOKU_MAX_CONCURRENT_GAMES=5
 .签到                 # 每日签到
 .打卡                 # 每日签到
 .points leaderboard   # 积分排行榜
-.points records       # 积分记录
 ```
 
 ### 炼金系统
