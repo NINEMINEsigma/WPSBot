@@ -28,7 +28,8 @@ async def callback_receive(request: Request):
         # 解析请求数据
         data = await request.json()
         logger.info(f"收到消息: chatid={data.get('chatid')}, creator={data.get('creator')}")
-        logger.debug(f"消息内容: {data.get('content')}")
+        logger.info(f"消息内容: {data.get('content')}")
+        logger.info(f"完整callback数据: {data}")
         
         # 验证请求
         try:
@@ -150,6 +151,12 @@ async def handle_command(game_type: str, command: str,
         if game_type == 'idiom':
             from games.idiom import IdiomGame
             game = IdiomGame()
+            return await game.handle(command, chat_id, user_id)
+        
+        # 五子棋
+        if game_type == 'gomoku':
+            from games.gomoku import GomokuGame
+            game = GomokuGame()
             return await game.handle(command, chat_id, user_id)
         
         # 未知游戏类型

@@ -68,5 +68,9 @@ GAME_CONFIG = {
             "平步青云", "云程发轫", "刃迎缕解", "解甲归田"
         ]
     },
+    "gomoku": {
+        "max_concurrent_games": 5,  # 每个聊天最多同时进行的游戏数
+        "board_size": 15,  # 棋盘大小
+    },
 }
 

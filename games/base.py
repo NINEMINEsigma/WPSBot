@@ -73,6 +73,15 @@ def get_help_message() -> str:
 - `.idiom reject [词语]` - 拒绝词语加入黑名单（仅发起人）
 - `.idiom blacklist` - 查看黑名单
 
+### ⚫ 五子棋
+- `.gomoku challenge` - 发起挑战
+- `.gomoku accept` - 接受挑战
+- `.gomoku A1` - 落子
+- `.gomoku show` - 显示棋盘
+- `.gomoku resign` - 认输
+- `.gomoku list` - 列出所有对战
+- `.gomoku stats` - 查看战绩
+
 ### 其他
 - `.help` - 显示帮助
 - `.stats` - 查看个人统计
@@ -105,7 +114,8 @@ def get_stats_message(user_id: int) -> str:
         'rps': '✊ 石头剪刀布',
         'guess': '🔢 猜数字',
         'quiz': '📝 问答游戏',
-        'idiom': '🀄 成语接龙'
+        'idiom': '🀄 成语接龙',
+        'gomoku': '⚫ 五子棋'
     }
     
     for row in stats:
